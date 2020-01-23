@@ -13,3 +13,8 @@
 | d.van.duivendijk@pzh.nl | Dirk van Duivendijk | F12XYn0EYiyTI7ra08st1XNyFgw3kBFlS7i1W9XC28jxs03g20
 | r.uchtmann@pzh.nl | Raden Uchtmann | peMrYIVoEdOaufRqsMen45OJxlWBvRDxyPn633iJdeufFOyQO5
 | e.verhaar@pzh.nl | Erik Verhaar | LrOTiJl9RvDYTglQSgJsPcUGR2BKw394Z3kAnIgUi0eJPLdGWF
+
+## Credentials voor automatische testing op /dev:
+| Email | Naam | Wachtwoord
+| ------ | ------ | ------ |
+| test@pzh.nl | AUTO_TEST | 1XQuB8tKi0Oy8xw059zNfN4nC1xYTohEmh56PE2ufOCQTusW9u
