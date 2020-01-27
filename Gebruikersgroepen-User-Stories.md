@@ -1,10 +1,12 @@
-| Beleidseigenaren | Afdeling | Functie | Mailadres
+## Beleidseigenaren 
+| Naam| Afdeling | Functie | Mailadres
 | ------ | ------ | ------ | ----- |
 | Rob den Dulk | W&G | Beleidsmedewerker grondwater | ar.den.dulk@pzh.nl
 | Wijnand van Smaalen | 
 | Pascal van Dam |
 
-| Beheerders| Afdeling | Functie | Mailadres 
+## Beheerders
+| Naam | Afdeling | Functie | Mailadres 
 | ------ | ------ | ------ | ----- |
 | Ingmar Emons | I&A | Beheerder database | i.emons@pzh.nl
 | Henk de Lange | I&A | GIS Specialist | hrs.de.lange@pzh.nl
@@ -17,8 +19,8 @@
 | Paul Gelderloos | RWB | GIS Specialist | ph.gelderloos@pzh.nl
 | Maartje Stevens | Communicatie | Contentadviseur | mp.stevens@pzh.nl
 
-
-| Raadplegers | Afdeling | Functie | Mailadres
+## Raadplegers
+| Naam | Afdeling | Functie | Mailadres
 | ------ | ------ | ------ | ----- |
 | Nynke de Vries | RWB | Planadviseur | t.de.vries@pzh.nl
 | Roswitha Abdala | Omgevingsbeleid | Secretaresse | rm.abdala@pzh.nl
