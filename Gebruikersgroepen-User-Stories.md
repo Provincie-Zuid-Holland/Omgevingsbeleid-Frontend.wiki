@@ -2,8 +2,8 @@
 | Naam| Afdeling | Functie | Mailadres
 | ------ | ------ | ------ | ----- |
 | Rob den Dulk | W&G | Beleidsmedewerker grondwater | ar.den.dulk@pzh.nl
-| Wijnand van Smaalen | 
-| Pascal van Dam |
+| Wijnand van Smaalen | Samec | Beleidsadviseur innovatie en economie | w.van.smaalen@pzh.nl
+| Pascal van Dam | MenM | Beleidsmedewerker Circulair | pe.van.dam@pzh.nl
 
 ## Beheerders
 | Naam | Afdeling | Functie | Mailadres 
