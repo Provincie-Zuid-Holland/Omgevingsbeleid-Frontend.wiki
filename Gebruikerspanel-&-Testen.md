@@ -7,6 +7,12 @@ Wie kunnen we benaderen:<br /><br />Wie hebben we wanneer, waarvoor benaderd
 <br />**Doel gesprek:**<br />
 <br />**Uitkomst/wensen:**<br /> -->
 
+<br />**Datum:**<br /> 13 februari 2020
+<br />**Gesproken met:**<br /> Evert-Jan Laméris & Aniek Derkx
+<br />**Functie:**<br /> Projectleider Omgevingsverordening
+<br />**Doel gesprek:**<br /> Afstemmen rondom omgevingsverordening in het D.O. - gaan we de goede richting op?
+<br />**Uitkomst/wensen:**<br /> --> Bijlagen in verordening zijn zeer belangrijk en moeten op de één of andere manier in het digitaal omgevingsbeleid. Daarnaast is niet duidelijk of de verordening enkel getoond moet worden (viewer) of ook aangepast kunnen worden in het D.O. (editor).
+
 <br />**Datum:**<br /> 22 jan 2020
 <br />**Gesproken met:**<br /> Pascal van Dam
 <br />**Functie:**<br /> Beleidseigenaar "Circulair Zuid-Holland"
