@@ -18,3 +18,10 @@
 | Email | Naam | Wachtwoord
 | ------ | ------ | ------ |
 | test@pzh.nl | AUTO_TEST | 1XQuB8tKi0Oy8xw059zNfN4nC1xYTohEmh56PE2ufOCQTusW9u
+
+## Links (O)TAP omgevingen:
+|Omgeving | Link |
+| ------ | ------ |
+|TEST: | https://obfrontendtest.z6.web.core.windows.net/ |
+|ACC: | https://obfrontendacc.z6.web.core.windows.net/ |
+|PROD: | https://obfrontendprod.z6.web.core.windows.net/ |
