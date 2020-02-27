@@ -6,6 +6,7 @@
 4. Check op werkingsgebied v.s. detailniveau kaart
 
 **Checkup met Marten & Aron**
+
 5. Issue #134: Als muteerder wil ik voor mijn beleidsobjecten de overdracht van eigenaar en opdrachtgever in gang kunnen zetten @PO: Moet een behandelend ambtenaar dit zelf kunnen regelen, of is dat de beheerder die dit regelt?
 Antwoord: Zou mooi zijn als een BA dit zelf kan, maar is geen must
 
