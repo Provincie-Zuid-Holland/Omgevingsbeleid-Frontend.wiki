@@ -23,5 +23,5 @@
 |Omgeving | Link |
 | ------ | ------ |
 |TEST: | https://obzhtest.azureedge.net/ |
-|ACC: | https://obfrontendacc.z6.web.core.windows.net/ |
-|PROD: | https://obfrontendprod.z6.web.core.windows.net/ |
+|ACC: | https://obzhacc.azureedge.net/ |
+|PROD: | https://obzhprod.azureedge.net/ |
