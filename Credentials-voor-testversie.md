@@ -22,6 +22,6 @@
 ## Links (O)TAP omgevingen:
 |Omgeving | Link |
 | ------ | ------ |
-|TEST: | https://obfrontendtest.z6.web.core.windows.net/ |
+|TEST: | https://obzhtest.azureedge.net/ |
 |ACC: | https://obfrontendacc.z6.web.core.windows.net/ |
 |PROD: | https://obfrontendprod.z6.web.core.windows.net/ |
