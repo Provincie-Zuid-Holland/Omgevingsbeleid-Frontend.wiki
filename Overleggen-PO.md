@@ -4,6 +4,7 @@
 2. Sprints van 3 weken i.p.v. 2 weken
 3. Issues van het bord met label "Overleggen PO"
 4. Check op werkingsgebied v.s. detailniveau kaart
+5. Is gearchiveerd daadwerkelijk een status?
 
 **Checkup met Marten & Aron**
 
