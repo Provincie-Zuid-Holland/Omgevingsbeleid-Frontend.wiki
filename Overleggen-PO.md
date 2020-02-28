@@ -1,6 +1,7 @@
 **Sprintreview 28 februari 2020**
 
 1. Flexibel-datamodel: Klopt deze term, want kunnen we vandaag "beleidsbeslissing" gebruiken, morgen "beleidskeuze" en overmorgen "beleidsprestatie". Of is het "Semantiek datamodel"
+Swen: Datamodel is flexibel! Een aanpassing van bijv. BB naar Beleidsprestatie (met andere velden) kan makkelijk 1 hele sprint kosten van alle disciplines, moet worden doorgevoerd in alle omgevingen (TAP))
 2. Sprints van 3 weken i.p.v. 2 weken
 3. Issues van het bord met label "Overleggen PO"
 4. Check op werkingsgebied v.s. detailniveau kaart
