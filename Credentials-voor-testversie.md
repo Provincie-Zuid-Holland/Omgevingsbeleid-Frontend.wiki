@@ -20,8 +20,8 @@
 | test@pzh.nl | AUTO_TEST | 1XQuB8tKi0Oy8xw059zNfN4nC1xYTohEmh56PE2ufOCQTusW9u
 
 ## Links (O)TAP omgevingen:
-|Omgeving | Link |
-| ------ | ------ | ------ |
-|TEST: | https://obzhtest.azureedge.net/ | https://test.obzh.nl/
-|ACC: | https://obzhacc.azureedge.net/ | https://acc.obzh.nl/
-|PROD: | https://obzhprod.azureedge.net/ |
+| Omgeving | Link | Doorverwijzing
+| ------ | ------ | ------ 
+| TEST: | https://obzhtest.azureedge.net/ | https://test.obzh.nl/
+| ACC: | https://obzhacc.azureedge.net/ | https://acc.obzh.nl/
+| PROD: | https://obzhprod.azureedge.net/ | 
