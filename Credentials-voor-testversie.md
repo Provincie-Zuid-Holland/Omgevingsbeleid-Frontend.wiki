@@ -21,7 +21,7 @@
 
 ## Links (O)TAP omgevingen:
 |Omgeving | Link |
-| ------ | ------ |
+| ------ | ------ | ------ |
 |TEST: | https://obzhtest.azureedge.net/ | https://test.obzh.nl/
 |ACC: | https://obzhacc.azureedge.net/ | https://acc.obzh.nl/
 |PROD: | https://obzhprod.azureedge.net/
