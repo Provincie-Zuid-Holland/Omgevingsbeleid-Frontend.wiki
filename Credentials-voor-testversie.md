@@ -12,7 +12,7 @@
 | jjj.huntink@pzh.nl | Jan Huntink | XfBsglDhroDExjGZVn0EandrZRuEwX2JB8SYnf2L4CzhKrwyNg
 | d.van.duivendijk@pzh.nl | Dirk van Duivendijk | F12XYn0EYiyTI7ra08st1XNyFgw3kBFlS7i1W9XC28jxs03g20
 | r.uchtmann@pzh.nl | Raden Uchtmann | peMrYIVoEdOaufRqsMen45OJxlWBvRDxyPn633iJdeufFOyQO5
-| e.verhaar@pzh.nl | Erik Verhaar | LrOTiJl9RvDYTglQSgJsPcUGR2BKw394Z3kAnIgUi0eJPLdGWF
+| e.verhaar@pzh.nl | Erik Verhaar | LWYywjXe5iBfNHV64CcVop5JigiaD7wKDFFy0zFxbC4eAhwwym
 
 ## Credentials voor automatische testing op /dev:
 | Email | Naam | Wachtwoord
