@@ -32,6 +32,7 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 - We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
 - We gebruiken Slack voor snelle communicatie (toegang via Coen of andere teamleden)
 - Bevindingen over het systeem kunnen worden geplaatst op het board [Bevindingen](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/3)
+- De feiten en dimensies staat gedefinieerd in het [datamodel](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Datamodel)
 
 ## Schermontwerp 🎨
 De ontwerpen voor de schermen zijn terug te vinden via: https://sketch.cloud/s/VvkD8
