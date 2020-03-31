@@ -233,3 +233,12 @@
 | Doelen | Lijst van koppelingen | | ? |
 | Belangen | Lijst van koppelingen | | ? |
 | Opgaven | Lijst van koppelingen | | ? |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
