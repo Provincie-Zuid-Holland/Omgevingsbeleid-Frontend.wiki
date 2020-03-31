@@ -114,3 +114,31 @@
 | Modified_By | Text | | Ja |
 | Modified_Date | DateTime | | Ja |
  
+### Beleidsbeslissing
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Eigenaar_1 | UUID | Lijst van Eigenaren | Nee (Tenzij status X) |
+| Eigenaar_2 | UUID | Lijst van Eigenaren | Nee (Tenzij status X) |
+| Portefeuillehouder_1 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
+| Portefeuillehouder_2 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
+| Opdrachtgever | UUID | Lijst van opdrachtgevers | Nee (Tenzij status X) |
+| Status | Keuze | (selectie van statussen) | Ja |
+| Titel | Text | | Ja |
+| Omschrijving_Keuze | Text | | ? |
+| Omschrijving_Werking | Text | | ? |
+| Aanleiding | Text | | ? |
+| Afweging | Text | | ? |
+| Provinciaal_Belang | Text | | ? |
+| Weblink | Text | | ? |
+| Besluitnummer | Text | | ? |
+| Tags | Text | | ? |
+| WerkingsGebieden | Lijst van koppelingen | | ? |
+| BeleidsRegels | Lijst van koppelingen | | ? |
+| Verordening | Lijst van koppelingen | | ? |
+| Maatregelen | Lijst van koppelingen | | ? |
+| Themas | Lijst van koppelingen | | ? |
+| Ambities | Lijst van koppelingen | | ? |
+| Doelen | Lijst van koppelingen | | ? |
+| Belangen | Lijst van koppelingen | | ? |
+| Opgaven | Lijst van koppelingen | | ? |
