@@ -5,6 +5,16 @@
 | Titel | Text | | Ja |
 | Omschrijving | Text | | Ja |
 | Weblink | Text | | Ja |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
+
 
 ### Belangen
 
@@ -14,6 +24,15 @@
 | Omschrijving | Text | | ? |
 | Weblink | Text | | ? |
 | Type | Keuze | 'Nationaal Belang', 'Wettelijke Taak & Bevoegdheid' | Ja |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Beleidsregel
 
@@ -22,6 +41,15 @@
 | Titel | Text | | Ja |
 | Omschrijving | Text | | ? |
 | Weblink | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Beleidsrelatie
 
@@ -34,6 +62,15 @@
 | Status | Keuze | 'Open', 'Akkoord', 'NietAkkoord', 'Verbroken' | Ja |
 | Aanvraag_Datum | DateTime | | Ja |
 | Datum_Akkoord | DateTime | | Nee |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Doel
 
@@ -42,6 +79,15 @@
 | Titel | Text | | Ja |
 | Omschrijving | Text | | ? |
 | Weblink | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Gebruikers
 
@@ -52,6 +98,15 @@
 | Wachtwoord | Text | | Ja |
 | Rol | Text | | ? |
 | Email | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Maatregelen
 
@@ -64,6 +119,15 @@
 | Specifiek_Of_Generiek | Keuze | "Gebiedsspecifiek", "Generiek" | ? |
 | Weblink | Text | | ? |
 | Tags | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Opgaven
 
@@ -72,6 +136,15 @@
 | Titel | Text | | Ja |
 | Omschrijving | Text | | ? |
 | Weblink | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
 
 ### Themas
 
@@ -80,6 +153,15 @@
 | Titel | Text | | Ja |
 | Omschrijving | Text | | ? |
 | Weblink | Text | | ? |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
  
 ### Verordening
 
@@ -97,6 +179,15 @@
 | Portefeuillehouder_1 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
 | Portefeuillehouder_2 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
 | Opdrachtgever | UUID | Lijst van opdrachtgevers | Nee (Tenzij status X) |
+| *Onderstaande velden worden niet getoond in muteerscherm* | - | - | - |
+| ID | Int | | Ja |
+| UUID | UUID | | Ja |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
  
 ### Werkingsgebied
 
