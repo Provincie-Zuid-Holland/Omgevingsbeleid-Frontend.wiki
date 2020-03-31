@@ -34,4 +34,36 @@
 | Status | Keuze | 'Open', 'Akkoord', 'NietAkkoord', 'Verbroken' | Ja |
 | Aanvraag_Datum | DateTime | | Ja |
 | Datum_Akkoord | DateTime | | Nee |
+
+### Doel
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Titel | Text | | Ja |
+| Omschrijving | Text | | ? |
+| Weblink | Text | | ? |
+
+### Gebruikers
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| UUID | UUID | | Ja |
+| Gebruikersnaam | Text | | Ja |
+| Wachtwoord | Text | | Ja |
+| Rol | Text | | ? |
+| Email | Text | | ? |
+
+### Maatregelen
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Titel | Text | | Ja |
+| Omschrijving | Text | | ? |
+| Gebied | UUID | | ? |
+| Verplicht_Programma | Keuze | 'Ja', 'Nee' | ? |
+| Specifiek_Of_Generiek | Keuze | "Gebiedsspecifiek", "Generiek" | ? |
+| Weblink | Text | | ? |
+| Tags | Text | | ? |
  
+
+
