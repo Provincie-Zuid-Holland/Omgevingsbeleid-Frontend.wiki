@@ -28,7 +28,7 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 
 ## Werkwijze 📆 
 
-- Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jisti](https://meet.jit.si/Omgevingsbeleid)
+- Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jitsi](https://meet.jit.si/Omgevingsbeleid)
 - We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
 
 ## Schermontwerp 🎨
