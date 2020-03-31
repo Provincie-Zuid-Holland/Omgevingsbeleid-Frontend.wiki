@@ -17,12 +17,15 @@ Het team bestaat uit de volgende leden
 
 ## Omgevingen
 
-*Ontwikkelomgeving* is nu nog op lokale computers ~wordt binnenkort http://obzhdev.azureedge.net~
+**Ontwikkelomgeving** is nu nog op lokale computers ~wordt binnenkort http://obzhdev.azureedge.net~
 
-*Testomgeving*: https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net)
+**Testomgeving**: https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net)
 
-*Acceptatie-omgeving*: https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net)
+**Acceptatie-omgeving**: https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net)
 
-*Live-omgeving*:https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (die verwijzen allebei naar https://obzhprod.azureedge.net)
+**Live-omgeving**: https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (die verwijzen allebei naar https://obzhprod.azureedge.net)
 
 ## Credentials per omgeving
+Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan staat op de volgende pagina's of zijn op te vragen bij Erik Verhaar (e.verhaar@pzh.nl)
+
+
