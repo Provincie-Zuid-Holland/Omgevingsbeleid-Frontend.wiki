@@ -98,5 +98,19 @@
 | Portefeuillehouder_2 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
 | Opdrachtgever | UUID | Lijst van opdrachtgevers | Nee (Tenzij status X) |
  
+### Werkingsgebied
 
-
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| UUID | UUID | | Ja |
+| OBJECTID | Getal | | Ja |
+| Werkingsgebied | Text | | Ja |
+| PRIMA | Getal | | ? |
+| FID | Getal | | ? |
+| Begin_Geldigheid | DateTime | | Ja |
+| Eind_Geldigheid | DateTime | | Ja |
+| Created_By | Text | | Ja |
+| Created_Date | DateTime | | Ja |
+| Modified_By | Text | | Ja |
+| Modified_Date | DateTime | | Ja |
+ 
