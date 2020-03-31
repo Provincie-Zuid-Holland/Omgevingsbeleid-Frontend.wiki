@@ -2,18 +2,18 @@
 
 Het team bestaat uit de volgende leden
 
-| Naam | Functie |
-| --- | --- |
-| Aiden Buis | Front-end developer |
-| Aron Duindam | Product Owner |
-| Bernard Vuijk | Projectleider |
-| Coen van de Bovenkamp | UX Designer |
-| Constantijn Hagenaar | Business Analyst |
-| Erik Verhaar | Functioneel Beheerder |
-| Ingmar Emons | Database |
-| Marten Terpstra | Product Owner |
-| Paulien Wan | Tester |
-| Swen Mulderij | Back-end developer (API) |
+| Naam | Functie | Werkdagen voor OB | Afwijkende e-mail |
+| --- | --- | --- | --- |
+| Aiden Buis | Front-end developer | di & vrij | hello@aidenbuis.com |
+| Aron Duindam | Product Owner | * | |
+| Bernard Vuijk | Projectleider | di & ? | |
+| Coen van de Bovenkamp | UX Designer | di & wo| |
+| Constantijn Hagenaar | Business Analyst | di | |
+| Erik Verhaar | Functioneel Beheerder | * | |
+| Ingmar Emons | Database | * | |
+| Marten Terpstra | Product Owner | * | |
+| Paulien Wan | Tester | di | |
+| Swen Mulderij | Back-end developer (API) | di & vrij | swenmulderij@gmail.com |
 
 ## Omgevingen 🌍
 
@@ -30,6 +30,7 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 
 - Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jitsi](https://meet.jit.si/Omgevingsbeleid)
 - We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
+- We gebruiken Slack voor snelle communicatie (toegang via Coen of andere teamleden)
 
 ## Schermontwerp 🎨
 De ontwerpen voor de schermen zijn terug te vinden via: https://sketch.cloud/s/VvkD8
