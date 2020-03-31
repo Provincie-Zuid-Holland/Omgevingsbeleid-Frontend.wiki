@@ -64,6 +64,39 @@
 | Specifiek_Of_Generiek | Keuze | "Gebiedsspecifiek", "Generiek" | ? |
 | Weblink | Text | | ? |
 | Tags | Text | | ? |
+
+### Opgaven
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Titel | Text | | Ja |
+| Omschrijving | Text | | ? |
+| Weblink | Text | | ? |
+
+### Themas
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Titel | Text | | Ja |
+| Omschrijving | Text | | ? |
+| Weblink | Text | | ? |
+ 
+### Verordening
+
+| Veldnaam | Type | Opmerking | Verplicht |
+| --- | --- | --- | --- |
+| Titel | Text | | Ja |
+| Inhoud | Text | | ? |
+| Status | Keuze | (selectie van statussen) | Ja |
+| Type | Keuze | 'Hoofdstuk', 'Afdeling', 'Paragraaf', 'Artikel' | Ja |
+| Volgnummer | Text | | Ja |
+| Werkingsgebied | UUID | | ? |
+| Weblink | Text | | ? |
+| Eigenaar_1 | UUID | Lijst van Eigenaren | Nee (Tenzij status X) |
+| Eigenaar_2 | UUID | Lijst van Eigenaren | Nee (Tenzij status X) |
+| Portefeuillehouder_1 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
+| Portefeuillehouder_2 | UUID | Lijst van Portefeuillehouders | Nee (Tenzij status X) |
+| Opdrachtgever | UUID | Lijst van opdrachtgevers | Nee (Tenzij status X) |
  
 
 
