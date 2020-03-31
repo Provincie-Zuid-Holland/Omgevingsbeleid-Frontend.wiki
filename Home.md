@@ -1,4 +1,4 @@
-## Het team
+## Het team 👨🏻‍💻
 
 Het team bestaat uit de volgende leden
 
@@ -15,7 +15,7 @@ Het team bestaat uit de volgende leden
 | Paulien Wan | Tester |
 | Swen Mulderij | Back-end developer (API) |
 
-## Omgevingen
+## Omgevingen 🌍
 
 Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan staat op de volgende pagina's of zijn op te vragen bij Erik Verhaar (e.verhaar@pzh.nl)
 
@@ -26,5 +26,11 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 | **Acceptatie-omgeving** | https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net) | |
 | **Live-omgeving** | https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (die verwijzen allebei naar https://obzhprod.azureedge.net) | |
 
+## Werkwijze 📆 
 
+- Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jisti](https://meet.jit.si/Omgevingsbeleid)
+- We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
+
+## Schermontwerp 🎨
+De ontwerpen voor de schermen zijn terug te vinden via: https://sketch.cloud/s/VvkD8
 
