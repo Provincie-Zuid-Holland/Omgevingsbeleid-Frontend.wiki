@@ -18,8 +18,11 @@ Het team bestaat uit de volgende leden
 ## Omgevingen
 
 De ontwikkeling vindt plaats op lokale computers ~:  http://obzhdev.azureedge.net~
+
 De testomgeving staat online op https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net)
+
 De acceptatie-omgeving staat online op https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net)
+
 De live-omgeving staat op https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (die verwijzen allebei naar https://obzhprod.azureedge.net)
 
 ## Credentials per omgeving
