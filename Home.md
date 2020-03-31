@@ -5,15 +5,15 @@ Het team bestaat uit de volgende leden
 | Naam | Functie |
 | --- | --- |
 | Aiden Buis | Front-end developer |
-| Swen Mulderij | Back-end developer (API) |
-| Ingmar Emons | Database |
+| Aron Duindam | Product Owner |
+| Bernard Vuijk | Projectleider |
 | Coen van de Bovenkamp | UX Designer |
 | Constantijn Hagenaar | Business Analyst |
 | Erik Verhaar | Functioneel Beheerder |
-| Paulien Wan | Tester |
+| Ingmar Emons | Database |
 | Marten Terpstra | Product Owner |
-| Aron Duindam | Product Owner |
-| Bernard Vuijk | Projectleider |
+| Paulien Wan | Tester |
+| Swen Mulderij | Back-end developer (API) |
 
 ## Omgevingen
 
