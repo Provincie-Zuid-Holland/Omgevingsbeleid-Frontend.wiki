@@ -31,6 +31,7 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 - Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jitsi](https://meet.jit.si/Omgevingsbeleid)
 - We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
 - We gebruiken Slack voor snelle communicatie (toegang via Coen of andere teamleden)
+- Bevindingen over het systeem kunnen worden geplaatst op het board [Bevindingen](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/3)
 
 ## Schermontwerp 🎨
 De ontwerpen voor de schermen zijn terug te vinden via: https://sketch.cloud/s/VvkD8
