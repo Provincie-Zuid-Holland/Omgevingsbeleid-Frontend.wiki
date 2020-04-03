@@ -29,9 +29,10 @@ Per omgeving zijn gebruikersnamen en wachtwoorden aangemaakt, een aantal hiervan
 ## Werkwijze 📆 
 
 - Elke dinsdagochtend hebben we om 10:00 uur een Standup via [Jitsi](https://meet.jit.si/Omgevingsbeleid)
-- We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om de stories bij te houden
 - We gebruiken Slack voor snelle communicatie (toegang via Coen of andere teamleden)
+- We gebruiken het [Sprintboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/2) om aan te geven wat er in iedere sprint gedaan wordt
 - Bevindingen over het systeem kunnen worden geplaatst op het board [Bevindingen](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/3)
+- We gebruiken het [Storyboard](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/projects/4) om de User Stories bij het houden
 - De feiten en dimensies staat gedefinieerd in het [datamodel](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Datamodel)
 - De prioriteiten die gedefinieerd zijn door de Product Owners zijn te vinden in de [Roadmap](https://docs.google.com/spreadsheets/d/1M4pc8J8t05CJFkkoZ28PFN8ZyVENEt34XfPAc0IIPwY/edit#gid=428321452)
 
