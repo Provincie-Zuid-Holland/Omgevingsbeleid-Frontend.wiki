@@ -13,6 +13,7 @@
 | d.van.duivendijk@pzh.nl | Dirk van Duivendijk | F12XYn0EYiyTI7ra08st1XNyFgw3kBFlS7i1W9XC28jxs03g20 | &#10004;
 | r.uchtmann@pzh.nl | Raden Uchtmann | peMrYIVoEdOaufRqsMen45OJxlWBvRDxyPn633iJdeufFOyQO5 | &#10004;
 | e.verhaar@pzh.nl | Erik Verhaar | LrOTiJl9RvDYTglQSgJsPcUGR2BKw394Z3kAnIgUi0eJPLdGWF | &#10004;
+| p.wan@pzh.nl | Paulien Wan | | 
 
 ## Credentials voor automatische testing op /dev:
 | Email | Naam | Wachtwoord
