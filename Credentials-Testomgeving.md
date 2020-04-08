@@ -1,4 +1,4 @@
-## Credentials ontwikkelteam :key:
+## Credentials ontwikkelteam 🔑 
 | Email | Naam | Wachtwoord | Check |
 | ------ | ------ | ------ | ------ |
 | cp.vande.bovenkamp@pzh.nl | Coen Van de Bovenkamp | fgRbyp4vSWWjFCXllozLiXK9cpaKjyREg3wSKABboMxCKbnIEc |
@@ -16,7 +16,7 @@
 | e.verhaar@pzh.nl | Erik Verhaar | LrOTiJl9RvDYTglQSgJsPcUGR2BKw394Z3kAnIgUi0eJPLdGWF | &#10004;
 | p.wan@pzh.nl | Paulien Wan | | 
 
-## Credentials voor automatische testing op /dev :electric_plug:
+## Credentials voor automatische testing op /dev 🔌 
 | Email | Naam | Wachtwoord
 | ------ | ------ | ------ |
 | test@pzh.nl | AUTO_TEST | 1XQuB8tKi0Oy8xw059zNfN4nC1xYTohEmh56PE2ufOCQTusW9u
