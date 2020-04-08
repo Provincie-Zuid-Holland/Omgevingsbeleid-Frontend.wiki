@@ -1,3 +1,4 @@
+## Credentials ontwikkelteam
 | Email | Naam | Wachtwoord | Check |
 | ------ | ------ | ------ | ------ |
 | cp.vande.bovenkamp@pzh.nl | Coen Van de Bovenkamp | fgRbyp4vSWWjFCXllozLiXK9cpaKjyREg3wSKABboMxCKbnIEc |
@@ -19,10 +20,3 @@
 | Email | Naam | Wachtwoord
 | ------ | ------ | ------ |
 | test@pzh.nl | AUTO_TEST | 1XQuB8tKi0Oy8xw059zNfN4nC1xYTohEmh56PE2ufOCQTusW9u
-
-## Links (O)TAP omgevingen:
-| Omgeving | Link | Doorverwijzing
-| ------ | ------ | ------ 
-| TEST: | https://obzhtest.azureedge.net/ | https://test.obzh.nl/
-| ACC: | https://obzhacc.azureedge.net/ | https://acc.obzh.nl/
-| PROD: | https://obzhprod.azureedge.net/ | www.obzh.nl/
