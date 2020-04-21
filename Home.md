@@ -7,7 +7,7 @@ Het team bestaat uit de volgende leden
 | Aiden Buis | Front-end developer | di & vrij | hello@aidenbuis.com |
 | Aron Duindam | Product Owner | * | |
 | Bernard Vuijk | Projectleider | di & ? | |
-| Coen van de Bovenkamp | UX Designer | di & wo| |
+| Coen van de Bovenkamp | UX Designer | di & do| |
 | Constantijn Hagenaar | Business Analyst | di | |
 | Erik Verhaar | Functioneel Beheerder | * | |
 | Ingmar Emons | Database | * | |
