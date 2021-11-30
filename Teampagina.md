@@ -21,7 +21,7 @@ Het team bestaat uit de volgende leden
 Er wordt gebruik gemaakt van de OTAP-methode. Voor iedere stap is een omgeving beschikbaar
 
 | Omgeving | URL | Doel |
-| --- | --- | --- | --- |
+| --- | --- | --- |
 | **Ontwikkelomgeving** | https://obfrontenddev.z6.web.core.windows.net/ | Omgeving voor developers |
 | **Testomgeving** | https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net) | Omgeving voor testteam |(https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Credentials-Testomgeving) |
 | **Acceptatie-omgeving** | https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net) | Omgeving voor Product Owners |
