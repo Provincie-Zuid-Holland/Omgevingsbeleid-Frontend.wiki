@@ -1,41 +1,41 @@
-## Het team 👨🏻‍💻
+## The team 👨🏻‍💻
 
-Het team bestaat uit de volgende leden
+The team consists of the following members:
 
-| Naam | Functie |
+| Name | Function |
 | --- | --- |
 | Aiden Buis | Front-end developer |
 | Aron Duindam | Product Owner |
-| Bernard Vuijk | Projectleider |
+| Bernard Vuijk | Project manager |
 | Coen van de Bovenkamp | UX Designer |
 | Constantijn Hagenaar | Business Analyst |
-| Erik Verhaar | Functioneel Beheerder |
-| Ingmar Emons | Database beheerder |
+| Erik Verhaar | Application administrator |
+| Ingmar Emons | Database administrator |
 | Jason Kalmijn | Full stack developer |
 | Marten Terpstra | Product Owner |
 | Paulien Wan | Tester |
 | Swen Mulderij | Back-end developer (API) |
 
-## Omgevingen 🌍
+## Environments 🌍
 
-Er wordt gebruik gemaakt van de OTAP-methode. Voor iedere stap is een omgeving beschikbaar
+The DTAP-method is being used to develop the application. There is a specific environment available for every step:
 
 | Omgeving | URL | Doel |
 | --- | --- | --- |
-| **Ontwikkelomgeving** | https://obfrontenddev.z6.web.core.windows.net/ | Omgeving voor developers |
-| **Testomgeving** | https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net) | Omgeving voor testteam |(https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Credentials-Testomgeving) |
-| **Acceptatie-omgeving** | https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net) | Omgeving voor Product Owners |
-| **Productie-omgeving** | https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (die verwijzen allebei naar https://obzhprod.azureedge.net) | Openbare omgeving voor raadplegers en muteerders |
+| **Development** | https://obfrontenddev.z6.web.core.windows.net/ | Environment for developing new functionalities |
+| **Test** | https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net) | Environment for testing new functionalities |
+| **Acceptance** | https://acc.obzh.nl (die verwijst naar https://obzhacc.azureedge.net) | Environment for accepting new functionalities |
+| **Production** | https://omgevingsbeleid.zuid-holland.nl & www.obzh.nl (both link to https://obzhprod.azureedge.net) | Environment for 'producing' and viewing policies |
 
-## Werkwijze 📆 
+## Work procedures 📆 
 
-- Elke dinsdagochtend hebben we om 10:00 uur een Standup
-- We gebruiken Slack voor snelle communicatie
-- We gebruiken Azure DevOps om onze (interne) User Stories bij te houden
-- De feiten en dimensies staat gedefinieerd in het [datamodel](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Datamodel)
+- We have a STUM meeting every Tuesday morning at 10:00
+- We use Slack for fast communication
+- We use Azure DevOps to organize our (own) User Stories
+- The facts and dimensions are defined in the [data model](https://github.com/Provincie-Zuid-Holland/Omgevingsbeleid-Frontend/wiki/Datamodel)
 
-## Schermontwerp 🎨
-De ontwerpen voor de schermen zijn [hier](https://www.figma.com/file/US24iemSVk4ZIhAdIDWy7V/Provincie-Zuid-Holland---Digitale-Huisstijl?node-id=2500%3A8381) terug te vinden.
+## Designs 🎨
+The designs for the front-end can be viewed [here](https://www.figma.com/file/US24iemSVk4ZIhAdIDWy7V/Provincie-Zuid-Holland---Digitale-Huisstijl?node-id=2500%3A8381)
 
 ## Roadmap 🚚
-De roadmap waar een grove planning wordt geschetst is [hier](https://www.figma.com/proto/hg7QFPhoCg0juUu3jEdG6w/Omgevingsbeleid-Roadmap?node-id=1%3A4&viewport=348%2C657%2C0.5435000658035278&scaling=min-zoom) te vinden
+The roadmap that shows a global planning for the project can be viewed [here](https://www.figma.com/proto/hg7QFPhoCg0juUu3jEdG6w/Omgevingsbeleid-Roadmap?node-id=1%3A4&viewport=348%2C657%2C0.5435000658035278&scaling=min-zoom)
