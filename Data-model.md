@@ -1,3 +1,7 @@
+## Diagram
+The complete data model of the Digitaal Omgevingsbeleid can be viewed [here](https://dbdiagram.io/d/61a6491d8c901501c0d9c725)
+
+## Tables
 ### Ambitie
 
 | Veldnaam | Type | Opmerking | Verplicht |
