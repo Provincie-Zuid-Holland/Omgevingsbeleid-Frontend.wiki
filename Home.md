@@ -29,7 +29,7 @@ The team consists of the following members:
 
 The DTAP-method is being used to develop the application. There is a specific environment available for every step:
 
-| Omgeving | URL | Doel |
+| Environment | URL | Goal |
 | --- | --- | --- |
 | **Development** | https://obfrontenddev.z6.web.core.windows.net/ | Environment for developing new functionalities |
 | **Test** | https://test.obzh.nl (die verwijst naar https://obzhtest.azureedge.net) | Environment for testing new functionalities |
