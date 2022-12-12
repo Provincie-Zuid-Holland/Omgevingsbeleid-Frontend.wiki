@@ -15,7 +15,8 @@
 |--|--|
 | Flask 1.1.2 | Microwebframework |
 | Marshmallow 3.8.0 | Object serialisatie |
-| SQLAlchemy 1.3.23 | Database abstractie |
+| SQLAlchemy 1.4 | Database abstractie |
+| FastAPI 0.88.0 | REST-Api Framework |
 | React ^18.0.1 | Front-end framework  |
 | axios  | JS library to make HTTP requests |
 | Babel | JavaScript Compiler  |
@@ -35,6 +36,8 @@ Zie ook de repository 'Omgevingsbeleid-API'
 | Apispec web framework integratie |  |
 | Apispec Marshmallow integratie |  |
 | Postman | API platform |
+| Pydantic  | Static typing and validation |
+| Docker | Development containers |
 
 ## Beheer
 | Component | Functie |
@@ -49,3 +52,4 @@ Zie ook de repository 'Omgevingsbeleid-API'
 | Jest  | Testing Library |
 | React Testing Library  | Testing Library |
 | Cypress  | Testing Library |
+| Pytest  | Testing Library |
