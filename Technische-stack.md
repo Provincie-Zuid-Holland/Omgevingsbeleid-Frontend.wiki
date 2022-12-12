@@ -16,13 +16,13 @@
 | Flask 1.1.2 | Microwebframework |
 | Marshmallow 3.8.0 | Object serialisatie |
 | SQLAlchemy 1.3.23 | Database abstractie |
-| React ^17.0.1 | Front-end framework  |
+| React ^18.0.1 | Front-end framework  |
 | axios  | JS library to make HTTP requests |
 | Babel | JavaScript Compiler  |
-| FontAwesome Pro  (betaald) | Iconen en fonts  |
+| FontAwesome (Gratis variant) | Iconen en fonts  |
 | Tailwindcss  | CSS Framework  |
-| ProseMirror  | WYSIWYG Editor  |
-| Sass  | CSS pre-processor  |
+| Quill  | WYSIWYG Editor  |
+| Sass | CSS pre-processor  |
 | Typescript  | Programmeertaal |
 
 ## Api-ontwikkeling
