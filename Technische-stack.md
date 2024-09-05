@@ -1,22 +1,16 @@
 ## IT-infrastructuur
 | Component | Functie |
 |--|--|
-| MS SQL Server 2019 | Database  |
-| Ubuntu 18.04 | Besturingssysteem  |
-| Debian buster | Besturingssysteem  |
+| Azure SQL Server 2022 | Database |
+| Azure App Service | Python web app |
+| Azure file storage | static web file server |
 | Geoserver 2.14 | Server for geospatial data |
 | PDOK-Geolocator | Locatieservice |
-| MS Internet information server 10 | Webserver |
-| Apache Tomcat 8.5 | Webcontainer |
 | Azure Cloud | Cloud computing platform |
 
 ## Applicatie-ontwikkeling
 | Component | Functie |
 |--|--|
-| Flask 1.1.2 | Microwebframework |
-| Marshmallow 3.8.0 | Object serialisatie |
-| SQLAlchemy 1.4 | Database abstractie |
-| FastAPI 0.88.0 | REST-Api Framework |
 | React ^18.0.1 | Front-end framework  |
 | axios  | JS library to make HTTP requests |
 | Babel | JavaScript Compiler  |
@@ -27,16 +21,15 @@
 | Typescript  | Programmeertaal |
 
 ## Api-ontwikkeling
-Zie ook de repository 'Omgevingsbeleid-API'
+Zie ook de repositories 'Omgevingsbeleid-API' en 'Omgevingsbeleid-DSO'
 | Component | Functie |
 |--|--|
-| Python 3.8 | Programmeertaal |
-| Flask Restful 0.3.6 | Flask extension |
-| Apispec 1.0 0b5 |  |
-| Apispec web framework integratie |  |
-| Apispec Marshmallow integratie |  |
-| Postman | API platform |
-| Pydantic  | Static typing and validation |
+| Python 3.10 | Programmeertaal |
+| SQLAlchemy | 2.0.32 | Database abstractie |
+| FastAPI | 0.112.2 | REST-Api Framework |
+| Jinja2 | 3.1.4 | Templating package |
+| OpenAPI Spec | OAS 3.0 |
+| Insomnia | REST-API request application |
 | Docker | Development containers |
 
 ## Beheer
